@@ -1,0 +1,14 @@
+import React from "react";
+
+const Country = ({ country }) => {
+  console.log(country);
+  return (
+    <div>
+      <h3>Name:{country.name.common}</h3>
+      <img src={country.flags.png}></img>
+      Population : {country.population}
+    </div>
+  );
+};
+
+export default Country;
